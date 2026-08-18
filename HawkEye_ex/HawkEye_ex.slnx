@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="HawkEye_ex/HawkEye_ex.vcxproj" Id="e1077aee-5248-47e6-a2d6-3e436a54fb31" />
+  <Project Path="PerformanceTests1/PerformanceTests1.vcxproj" />
+</Solution>

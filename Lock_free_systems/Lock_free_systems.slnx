@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Lock_free_systems/Lock_free_systems.vcxproj" Id="eba27664-374d-459e-a803-d28879cf9fbb" />
+</Solution>

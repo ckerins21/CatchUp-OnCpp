@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="orderBook/orderBook.vcxproj" />
+  <Project Path="orderBook/orderBook.vcxproj" Id="499fc3d8-57c2-44b0-8c70-f2d648a5d266" />
 </Solution>
